@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-checker-mysql"
+version = "0.2.0"
+description = "Static MySQL SQL checker for WorkBuddy CLI + Skill Connector"
+requires-python = ">=3.10"
+dependencies = ["sqlglot>=25.0.0"]
+
+[project.scripts]
+sql-checker = "sql_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sql_checker*"]

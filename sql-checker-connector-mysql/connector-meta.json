@@ -1,0 +1,22 @@
+{
+  "name": "MySQL SQL Checker",
+  "name_zh": "MySQL SQL 检查器",
+  "name_en": "MySQL SQL Checker",
+  "description": "Statically parse and review MySQL SQL without connecting to or executing against a database.",
+  "description_zh": "静态解析和审查 MySQL SQL，不连接数据库，也不执行 SQL。",
+  "description_en": "Statically parse and review MySQL SQL without connecting to or executing against a database.",
+  "source": "mysql-sql-checker",
+  "type": "cli",
+  "version": "0.2.0",
+  "minWorkbuddyVersion": "5.0.0",
+  "examples_zh": [
+    "检查这段 MySQL SQL 是否存在安全风险：DELETE FROM orders;",
+    "解析这段 SQL 并给出风险等级，不要执行 SQL。",
+    "检查 SQL 文件中的语法问题和危险操作。"
+  ],
+  "examples_en": [
+    "Review this MySQL SQL for safety risks without executing it.",
+    "Parse this SQL and report its risk level.",
+    "Check a SQL file for syntax issues and dangerous operations."
+  ]
+}
