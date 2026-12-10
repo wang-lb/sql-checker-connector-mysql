@@ -1,0 +1,22 @@
+{
+  "runtime": {
+    "type": "python",
+    "version": ">=3.10"
+  },
+  "init": {
+    "darwin": "python -m pip install --upgrade https://github.com/wang-lb/sql-checker-connector-mysql/releases/download/v0.2.0/sql_checker_mysql-0.2.0-py3-none-any.whl",
+    "linux": "python -m pip install --upgrade https://github.com/wang-lb/sql-checker-connector-mysql/releases/download/v0.2.0/sql_checker_mysql-0.2.0-py3-none-any.whl",
+    "win32": "python -m pip install --upgrade https://github.com/wang-lb/sql-checker-connector-mysql/releases/download/v0.2.0/sql_checker_mysql-0.2.0-py3-none-any.whl"
+  },
+  "unAuth": {
+    "darwin": "sql-checker logout",
+    "linux": "sql-checker logout",
+    "win32": "sql-checker.exe logout"
+  },
+  "status": {
+    "darwin": "sql-checker status",
+    "linux": "sql-checker status",
+    "win32": "sql-checker.exe status"
+  },
+  "statusMatch": "SQL Checker ready"
+}
