@@ -4,9 +4,9 @@
     "version": ">=3.10"
   },
   "init": {
-    "darwin": "python -m pip install \"git+https://github.com/YOUR_ORG/sql-checker-connector-mysql.git\"",
-    "linux": "python -m pip install \"git+https://github.com/YOUR_ORG/sql-checker-connector-mysql.git\"",
-    "win32": "python -m pip install \"git+https://github.com/YOUR_ORG/sql-checker-connector-mysql.git\""
+    "darwin": "python -m pip install \"git+https://github.com/wang-lb/sql-checker-connector-mysql.git\"",
+    "linux": "python -m pip install \"git+https://github.com/wang-lb/sql-checker-connector-mysql.git\"",
+    "win32": "python -m pip install \"git+https://github.com/wang-lb/sql-checker-connector-mysql.git\""
   },
   "unAuth": {
     "darwin": "sql-checker logout",
